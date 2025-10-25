@@ -1,0 +1,22 @@
+C:\Users\name123\Desktop\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe.config
+C:\Users\name123\Desktop\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe
+C:\Users\name123\Desktop\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.pdb
+C:\Users\name123\Desktop\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.AssemblyReference.cache
+C:\Users\name123\Desktop\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.CoreCompileInputs.cache
+C:\Users\name123\Desktop\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.exe
+C:\Users\name123\Desktop\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.pdb
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe.config
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.pdb
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.AssemblyReference.cache
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.exe.config
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.exe
+C:\Users\dell\Desktop\TIC\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.pdb
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe.config
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.exe
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\bin\Debug\ConsoleAppIPG203.pdb
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.AssemblyReference.cache
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.exe
+C:\Users\Hp\Downloads\Telegram Desktop\ConsoleAppIPG203\ConsoleAppIPG203\obj\Debug\ConsoleAppIPG203.pdb
